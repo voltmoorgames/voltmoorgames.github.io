@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voltstride: Last Survivor</title>
+<meta name="description" content="Run, jump and blast robots in a neon city. A 2D action platformer for Android with 39 levels and a boss in every one.">
+<meta property="og:title" content="Voltstride: Last Survivor">
+<meta property="og:description" content="Run, jump and blast robots in a neon city. 39 levels, a boss in every one.">
+<meta property="og:image" content="https://voltmoorgames.github.io/voltstride/cover.jpg">
+<link rel="icon" href="icon.png">
+<style>
+:root { --bg:#07131C; --card:#0D202C; --fg:#E4EFF4; --muted:#9DB3BF; --cyan:#5FE0F5; --line:#1F3A48; color-scheme:dark; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 system-ui,"Segoe UI",Roboto,sans-serif; }
+main, footer { max-width:64rem; margin:0 auto; padding:0 16px; }
+.cover { display:block; width:100%; height:auto; border-radius:0 0 8px 8px; }
+h1 { font-size:clamp(1.8rem,5vw,2.6rem); line-height:1.15; margin:2rem 0 .5rem; text-wrap:balance; }
+h2 { font-size:1.25rem; line-height:1.3; margin:0 0 .4rem; }
+p { max-width:62ch; margin:.4rem 0; }
+.es { color:var(--muted); }
+a { color:var(--cyan); }
+.join { margin:1.8rem 0 2rem; padding:1.2rem 1.3rem 1.4rem; background:var(--card); border:1px solid var(--line); border-radius:8px; }
+.steps { display:flex; flex-wrap:wrap; gap:.7rem; margin-top:1rem; }
+.btn { background:var(--cyan); color:#07131C; font-weight:700; text-decoration:none; padding:.75rem 1.3rem; border-radius:6px; }
+.btn:hover { background:#9BEEFB; }
+a:focus-visible { outline:3px solid var(--fg); outline-offset:3px; }
+.shots { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
+.shots img { width:100%; height:auto; border-radius:6px; display:block; }
+@media (max-width:640px) { .shots { grid-template-columns:1fr; } .btn { width:100%; text-align:center; } }
+footer { margin-top:2.5rem; padding-block:1.4rem 2.5rem; border-top:1px solid var(--line); color:var(--muted); font-size:.95rem; }
+</style>
+</head>
+<body>
+<main>
+  <img class="cover" src="cover.jpg" width="1024" height="500" alt="Voltstride: Last Survivor. The hero runs across a ruined rooftop, chased by robots and drones.">
+  <h1>Voltstride: Last Survivor</h1>
+  <p>Year 2089. The AI has taken the city and you are one of the last still standing. Run, double jump and blast your way through 39 levels, with a boss at the end of each one. Free, with ads and an optional purchase. Play offline, no account needed.</p>
+  <p class="es" lang="es">Año 2089. La IA ha tomado la ciudad y eres de los últimos que siguen en pie. Corre, haz doble salto y ábrete paso a disparos en 39 niveles, cada uno con su jefe. Gratis, con anuncios y una compra opcional. Juega sin conexión y sin cuenta.</p>
+
+  <!-- PRUEBA CERRADA: al publicar el juego, cambiar todo este bloque por un boton a la ficha de Google Play -->
+  <div class="join">
+    <h2>Now in closed testing on Android</h2>
+    <p>Use the same Google account for both steps, and please keep the game installed for 14 days.</p>
+    <p class="es" lang="es">En pruebas para Android. Usa la misma cuenta de Google en los dos pasos y deja el juego instalado 14 días.</p>
+    <div class="steps">
+      <a class="btn" href="https://groups.google.com/g/paintsort-testers">1. Join the test group</a>
+      <a class="btn" href="https://play.google.com/apps/testing/com.voltmoor.voltstride">2. Become a tester</a>
+    </div>
+  </div>
+  <!-- FIN PRUEBA CERRADA -->
+
+  <div class="shots">
+    <img src="shot1.jpg" width="1280" height="720" loading="lazy" alt="Fighting a drone on the neon rooftops">
+    <img src="shot2.jpg" width="1280" height="720" loading="lazy" alt="Boss fight against the jungle monster">
+    <img src="shot3.jpg" width="1280" height="720" loading="lazy" alt="Boss fight against the crane robot in the port">
+    <img src="shot4.jpg" width="1280" height="720" loading="lazy" alt="Carnivorous plants and robots in the jungle">
+    <img src="shot5.jpg" width="1280" height="720" loading="lazy" alt="Shooting a drone in a thunderstorm">
+    <img src="shot6.jpg" width="1280" height="720" loading="lazy" alt="Outfit shop">
+  </div>
+</main>
+<footer>
+  <p>Voltmoor Games · <a href="mailto:voltmoorgames@gmail.com">voltmoorgames@gmail.com</a> · <a href="privacy.html">Privacy policy / Política de privacidad</a></p>
+  <p>Also by us: <a href="../">Paint Sort: Museum Puzzle</a></p>
+</footer>
+</body>
+</html>
